@@ -1,0 +1,4 @@
+rows_per_table,table_load_ms,nested_loop_ms,hash_join_ms
+100,0.095,0.672,0.032
+1000,0.84,51.624,0.249
+5000,3.73,1465.333,1.584

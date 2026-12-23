@@ -1,0 +1,5 @@
+workload,index,ops_per_s,std
+read-heavy 95/5,btree,27014,6753
+read-heavy 95/5,lsm,9889,302
+write-heavy 5/95,btree,17091,366
+write-heavy 5/95,lsm,75162,2007

@@ -1,0 +1,5 @@
+query,access_path,ms_per_query,std
+point lookup,full scan,36.177,0.486
+point lookup,B+ Tree index,0.063,0.003
+range 1% of table,full scan,39.975,2.858
+range 1% of table,B+ Tree index,0.906,0.029
